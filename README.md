@@ -55,4 +55,4 @@ Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1989). *Heart Disease*
 
 ## Author
 
-[Your name] · [LinkedIn URL] · [Email]
+Grace Lamaster
